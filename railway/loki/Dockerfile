@@ -17,7 +17,7 @@
 # e' rimasta sopra un pin 3.7.7 finche' una revisione avversaria non l'ha vista: un
 # commento ancorato a una versione diventa falso al primo bump e non lo dice nessuno.
 # Percio' adesso l'ancora e' la MISURA (data + digest verificato), non la classifica.
-FROM grafana/loki:3.7.7@sha256:d70e4659623f3e109af669cae76fe2a5dd5be54e2298fe8aed380d982fbc2500
+FROM grafana/loki:3.7.11@sha256:4c86f2ad5003304c8da84d29da2279b04eb999d716f8089c88e4fa4a44b0781e
 
 # 10001 e' l'utente che l'immagine di Loki usa gia' (letto con `docker inspect`,
 # non assunto).
